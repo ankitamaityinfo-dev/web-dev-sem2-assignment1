@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Smart Event Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <h1 class="title">🎯 Smart Event Dashboard</h1>
+
+    <div class="container">
+
+        <!-- Add Event Form -->
+        <div class="card form-card">
+            <h2>Add New Event</h2>
+
+            <label>Event Title:</label>
+            <input type="text" id="eventTitle">
+
+            <label>Event Date:</label>
+            <input type="date" id="eventDate">
+
+            <label>Category:</label>
+            <select id="eventCategory">
+                <option>Conference</option>
+                <option>Workshop</option>
+                <option>Seminar</option>
+                <option>Meetup</option>
+            </select>
+
+            <label>Description:</label>
+            <textarea id="eventDescription"></textarea>
+
+            <button id="addEventBtn">Add Event</button>
+        </div>
+
+        <!-- Events Section -->
+        <div class="card events-card">
+            <h2>My Events</h2>
+
+            <div class="top-buttons">
+                <button id="clearEvents">Clear All Events</button>
+                <button id="addSample">Add Sample Events</button>
+            </div>
+
+            <div id="eventsContainer">
+                <p class="empty-message">No events yet. Add your first event!</p>
+            </div>
+        </div>
+
+    </div>
+
+    <!-- DOM Demo -->
+    <div class="card dom-card">
+        <h2>DOM Manipulation Demo</h2>
+        <div class="key-box">
+            <strong>You Pressed:</strong> <span id="keyDisplay">None</span>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
